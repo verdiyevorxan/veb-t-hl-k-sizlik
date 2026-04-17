@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="az">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="İkinci-tapşırıq-(CSS).css">
+<title>Giriş</title>
+
+</head>
+
+<body>
+
+<div class="container">
+
+  <div class="logo">
+
+    <img src="Loqo.png" alt="Loqo">
+
+
+  <div class="box">
+  
+  <h2>Giriş</h2>
+
+    <form>
+
+    <label>İstifadəçi adı</label>
+    <input type="text" name="username" id="username">
+    <p id="ad"></p>
+
+    <label>Parol</label>
+    <input type="password" name="password" id="password">
+    <p id="parol"></p>
+
+    <button type="submit">Daxil ol</button>
+
+    </form>
+
+  </div>
+
+</div>
+
+<script>
+
+    let user = document.getElementById("username");
+    let pass = document.getElementById("password");
+
+    let ad = document.getElementById("ad");
+    let parol = document.getElementById("parol");
+
+
+    user.oninput = function(){
+
+    if(user.value.length < 6){
+    ad.innerHTML = "Ən azı 6 simvol olmalıdır";}
+    
+    else{
+    ad.innerHTML = "";}}
+
+    pass.oninput = function(){
+    
+    if(pass.value.length < 6){
+    parol.innerHTML = "Ən azı 6 simvol olmalıdır";}
+    
+    else{
+    parol.innerHTML = "";}}
+
+</script>
+
+
+</body>  
+
+</html>

@@ -1,0 +1,77 @@
+<style>
+
+*{box-sizing: border-box;}
+
+body::before {
+  content: "";
+  position: absolute;
+  width: 100%; height: 100%;
+  background: url('Arxa-fon.avif') center/cover;
+  opacity: 0.04;
+  pointer-events: none;}
+
+html, body{
+  margin:0;
+  padding:0;
+  overflow-x:hidden;
+  max-heigth:100vh;
+  font-family: Georgia, sans-serif;
+  background: linear-gradient(140deg, #e5f4fd, #000000);
+  background-repeat: no-repeat;
+  background-attachment: fixed;}
+
+.container{
+  width:100%;
+  max-width:500px;
+  margin:175px auto;
+  padding:0 15px;
+  text-align:center;}
+
+.logo img{
+  width:425px;
+  max-width:100%;
+  height:auto;
+  margin-bottom:10px;}
+
+.box{
+  width:100%;
+  background:#fff;
+  padding:25px 15px;
+  border:1px solid black;
+  border-radius: 8px;}
+
+h2{
+  margin-top:0;}
+
+input{
+  width:100%;
+  margin-top:5px;
+  margin-bottom:10px;
+  padding:6px;
+  border-radius: 8px;
+  box-sizing: border-box;}
+
+button{
+  width:100%;
+  padding:7px;
+  background:black;
+  color:white;
+  border:none;
+  border-radius:8px;
+  font-size:15px;}
+
+#ad, #parol{
+  color: red;
+  font-size: 14px;
+  margin: 5px 0 10px 0;
+  text-align: left;
+  max-width: 100%;}
+
+@media (max-width: 500px){
+  .container{
+  margin:225px auto;}
+
+.logo img{
+    width:90%;}}
+
+</style>
